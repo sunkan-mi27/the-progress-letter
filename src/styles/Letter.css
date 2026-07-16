@@ -1,0 +1,15 @@
+.letter {
+  padding: 0 48px 56px;
+}
+.letter h2 {
+  font-size: 30px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.letter p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #475569;
+  margin-bottom: 18px;
+}

@@ -1,0 +1,132 @@
+.cta {
+  padding: 120px 24px;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.cta-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  margin-bottom: 28px;
+  border-radius: 999px;
+  background: #e8f8ef;
+  color: #15803d;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.cta h2 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.1;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 28px;
+}
+
+.cta p {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #6b7280;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 42px;
+  border: none;
+  outline: none;
+  border-radius: 999px;
+  background: #22c55e;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: #16a34a;
+  transform: translateY(-3px);
+  box-shadow: 0 16px 35px rgba(34, 197, 94, 0.25);
+}
+
+.cta-button:active {
+  transform: translateY(0);
+}
+
+.cta-button:focus-visible {
+  outline: 3px solid rgba(34, 197, 94, 0.25);
+  outline-offset: 4px;
+}
+
+/* ==========================
+   TABLETS
+========================== */
+
+@media (max-width: 992px) {
+  .cta {
+    padding: 100px 24px;
+  }
+
+  .cta h2 {
+    font-size: 3rem;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+  .cta {
+    padding: 80px 20px;
+  }
+
+  .cta h2 {
+    font-size: 2.4rem;
+  }
+
+  .cta p {
+    font-size: 1rem;
+    margin-bottom: 40px;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 340px;
+    padding: 16px 28px;
+  }
+}
+
+/* ==========================
+   SMALL PHONES
+========================== */
+
+@media (max-width: 480px) {
+  .cta {
+    padding: 70px 18px;
+  }
+
+  .cta h2 {
+    font-size: 2rem;
+  }
+
+  .cta-badge {
+    font-size: 0.85rem;
+    padding: 8px 18px;
+  }
+
+  .cta p {
+    line-height: 1.8;
+  }
+}
